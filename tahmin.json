@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-28T08:02:21Z",
+ "guncelleme": "2026-11-28T17:38:52Z",
  "yontem": "Ürün maliyeti (ABD dizel/benzin vadelisi × dolar kuru) son pompa değişikliğine göre",
  "kaynak": {
   "piyasa": "Yahoo Finance",
@@ -21,13 +21,17 @@
   }
  },
  "benzin": {
-  "yon": "yatay",
+  "yon": "zam",
   "tutar": null,
-  "guven": null,
-  "dayanak": "hesap",
+  "guven": "orta",
+  "dayanak": "haber",
   "hesap_fark": -0.26,
   "son_degisim": "2026-11-24",
   "son_degisim_fark": 0.12,
-  "haber": null
+  "haber": {
+   "yon": "zam",
+   "adet": 4,
+   "tutar": null
+  }
  }
 }
