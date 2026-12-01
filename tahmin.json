@@ -1,37 +1,29 @@
 {
- "guncelleme": "2026-11-30T13:58:34Z",
+ "guncelleme": "2026-12-01T05:54:44Z",
  "yontem": "Ürün maliyeti (ABD dizel/benzin vadelisi × dolar kuru) son pompa değişikliğine göre",
  "kaynak": {
   "piyasa": "Yahoo Finance",
-  "pompa": "opet-istanbul",
+  "pompa": "gecmis.json",
   "haber": "Google Haberler"
  },
  "motorin": {
   "yon": "indirim",
-  "tutar": 1.25,
-  "guven": "dusuk",
+  "tutar": 1.5,
+  "guven": "orta",
   "dayanak": "hesap",
-  "hesap_fark": -1.19,
+  "hesap_fark": -1.5,
   "son_degisim": "2026-11-26",
-  "son_degisim_fark": -4.3,
-  "haber": {
-   "yon": "zam",
-   "adet": 11,
-   "tutar": null
-  }
+  "son_degisim_fark": -4.24,
+  "haber": null
  },
  "benzin": {
-  "yon": "zam",
+  "yon": "yatay",
   "tutar": null,
-  "guven": "orta",
-  "dayanak": "haber",
-  "hesap_fark": -0.28,
-  "son_degisim": "2026-11-24",
-  "son_degisim_fark": 0.12,
-  "haber": {
-   "yon": "zam",
-   "adet": 11,
-   "tutar": null
-  }
+  "guven": null,
+  "dayanak": "hesap",
+  "hesap_fark": -0.48,
+  "son_degisim": "2026-11-21",
+  "son_degisim_fark": -2.87,
+  "haber": null
  }
 }
