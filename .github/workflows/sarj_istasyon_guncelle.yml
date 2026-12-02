@@ -1,0 +1,49 @@
+name: EV Şarj İstasyonları Güncelleme
+
+on:
+  schedule:
+    # Her ayın 5'i, UTC 03:30 (Türkiye saatiyle 06:30)
+    - cron: '30 3 5 * *'
+  workflow_dispatch: # Elle tetikleme
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sarj-istasyon-guncelle
+  cancel-in-progress: false
+
+jobs:
+  update-ev-stations:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Depoyu Çek (Checkout)
+        uses: actions/checkout@v4
+
+      - name: Python Kurulumu
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Kütüphaneleri Yükle
+        run: pip install requests
+
+      # OpenStreetMap (Overpass) + geoBoundaries ADM2 ilçe sınırları.
+      # Sonuç şüpheli derecede küçükse (<200 istasyon) dosyalara dokunmaz ve hata koduyla çıkar.
+      - name: EV Şarj İstasyonlarını Derle
+        run: python araclar/sarj_istasyon_derle.py /tmp/sarj_istasyon --indir --cikti sarj_istasyonlari.json src/data/sarjIstasyonlari.json
+
+      - name: Değişiklikleri Kaydet ve Gönder
+        run: |
+          git config --global user.name 'MazotBot'
+          git config --global user.email 'bot@mazotapp.com'
+          git add sarj_istasyonlari.json src/data/sarjIstasyonlari.json
+          if git diff --cached --quiet; then
+            echo "EV şarj istasyonu listesinde değişiklik yok."
+          else
+            git commit -m "EV şarj istasyonları güncellendi: $(date -u +%Y-%m-%d)"
+            git pull --rebase --autostash
+            git push
+          fi

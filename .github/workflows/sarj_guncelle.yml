@@ -1,0 +1,61 @@
+name: Otomatik EV Şarj Fiyat Güncelleme
+
+on:
+  schedule:
+    # Her 6 saatte bir (UTC 00:15, 06:15, 12:15, 18:15)
+    - cron: '15 */6 * * *'
+  workflow_dispatch: # Elle tetikleme
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sarj-fiyat-guncelle
+  cancel-in-progress: false
+
+jobs:
+  update-ev-prices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Depoyu Çek (Checkout)
+        uses: actions/checkout@v4
+
+      - name: Python Kurulumu
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Kütüphaneleri Yükle
+        run: pip install requests
+
+      # Boş/eksik veri koruması: en az 15 operatör ve 10 fiyatlı satır yoksa
+      # sarj-fiyatlar.json'a dokunmaz ve hata koduyla çıkar.
+      # Aynı zamanda 30 günlük geçmiş (sarj_gecmis.json) ve fiyat indirim/artış
+      # kayıtlarını (sarj_degisimler.json) günceller.
+      - name: EV Şarj Tarifelerini ve Geçmişini Çek
+        run: python sarj_botu.py
+
+      - name: Canlı EV Soket Durumu Anlık Görüntüsü
+        run: python araclar/soket_durum_botu.py || echo "::warning::Soket durumu güncellemesi atlandı."
+
+      - name: Bölgesel Şarj İndirimi Push Bildirimleri (tanımlıysa)
+        env:
+          PUSH_TOKENS_JSON: ${{ secrets.PUSH_TOKENS_JSON }}
+          PUSH_TOKENS_URL: ${{ secrets.PUSH_TOKENS_URL }}
+          PUSH_API_SECRET: ${{ secrets.PUSH_API_SECRET }}
+        run: python araclar/bildirim_gonder.py --sarj || echo "::warning::EV bildirim gönderimi atlandı."
+
+      - name: Değişiklikleri Kaydet ve Gönder
+        run: |
+          git config --global user.name 'MazotBot'
+          git config --global user.email 'bot@mazotapp.com'
+          git add sarj-fiyatlar.json sarj_gecmis.json sarj_degisimler.json soket_durum.json son_bildirim.json 2>/dev/null || true
+          if git diff --staged --quiet; then
+            echo "EV şarj fiyatlarında değişiklik yok."
+          else
+            git commit -m "Güncel EV şarj fiyatları ve geçmişi: $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git pull --rebase --autostash
+            git push
+          fi

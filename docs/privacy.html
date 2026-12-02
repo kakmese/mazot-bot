@@ -4,23 +4,47 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>OtoYakıt - Gizlilik Politikası</title>
-<style>body{font-family:-apple-system,sans-serif;max-width:700px;margin:0 auto;padding:24px 16px;color:#2A1F15;line-height:1.7;background:#FAF6EF}h1{color:#C47418}h2{color:#0F6E56;margin-top:24px}.date{color:#8A7F72;font-size:13px}</style>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 0 auto; padding: 28px 18px 48px; color: #131715; line-height: 1.72; background: #F6F7F6; }
+  h1 { color: #0D5C48; margin-bottom: 4px; }
+  h2 { color: #0B4D5C; margin-top: 26px; margin-bottom: 8px; font-size: 18px; }
+  .date { color: #626D67; font-size: 13px; margin-bottom: 20px; }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 8px; }
+  a { color: #0D5C48; font-weight: 600; }
+</style>
 </head>
 <body>
-<h1>OtoYakıt - Gizlilik Politikası</h1>
-<p class="date">Son güncelleme: Nisan 2026</p>
-<h2>Toplanan Veriler</h2>
-<p>OtoYakıt yalnızca temel işlevler için gerekli verileri toplar. Konum bilgisi en yakın istasyonları göstermek için kullanılır ve hiçbir sunucuya gönderilmez. Favori istasyonlar ve tercihler yalnızca cihazınızda saklanır.</p>
-<h2>Veri Paylaşımı</h2>
-<p>Kişisel verileriniz üçüncü taraflarla paylaşılmaz.</p>
-<h2>Üçüncü Taraf Hizmetler</h2>
-<p>Fiyat verileri doviz.com, döviz kurları exchangerate-api.com üzerinden anonim olarak alınır.</p>
-<h2>Veri Güvenliği</h2>
-<p>Tüm veriler cihazınızda saklanır. Uygulamayı kaldırdığınızda silinir.</p>
-<h2>Çocukların Gizliliği</h2>
-<p>13 yaşın altındaki çocuklardan bilerek veri toplanmaz.</p>
-<h2>İletişim</h2>
-<p>kakmese07@gmail.com</p>
-<p style="margin-top:32px;color:#8A7F72;font-size:12px">© 2026 Kadir Akmeşe</p>
+<h1>OtoYakıt — Gizlilik Politikası</h1>
+<p class="date">Son güncelleme: Aralık 2026 · Sürüm 1.2.0</p>
+
+<h2>1. Uygulama Hakkında</h2>
+<p>OtoYakıt, Türkiye genelindeki günlük akaryakıt fiyatlarını ve elektrikli araç şarj tarifelerini karşılaştırmanıza, haritada istasyon ve canlı soket durumu bulmanıza ve yakıt/şarj harcamalarınızı takip etmenize yardımcı olan ücretsiz bir mobil uygulamadır. Geliştirici: Kadir Akmeşe.</p>
+
+<h2>2. Konum, Bildirim, Kamera ve Kişisel Veriler</h2>
+<ul>
+  <li><strong>Konum Bilgisi:</strong> Yalnızca siz izin verdiğinizde, bulunduğunuz il/ilçeyi belirlemek, haritada konumunuzu göstermek ve istasyonlara mesafeyi hesaplamak için cihazınızda kullanılır.</li>
+  <li><strong>Bildirimler:</strong> Yalnızca siz açtığınızda zam/indirim uyarıları, bölgesel şarj kampanyaları ve günlük fiyat kontrol hatırlatması göndermek için kullanılır; Ayarlar'dan istediğiniz zaman kapatabilirsiniz.</li>
+  <li><strong>Kamera ve Fotoğraf Galerisi:</strong> Yalnızca siz bir istasyona fotoğraf eklemek istediğinizde fotoğraf çekmek veya galeriden seçmek için kullanılır; arka planda erişilmez.</li>
+  <li><strong>Hesap / Kimlik:</strong> Uygulama hesap açtırmaz; ad, e-posta, telefon numarası veya kimlik verisi toplamaz.</li>
+</ul>
+
+<h2>3. Verilerin Saklanması ve Silinmesi</h2>
+<p>İlçe seçiminiz, araç tipiniz, depo/batarya profiliniz, kart tercihleriniz, sabitlenen istasyonlarınız, dolum/şarj kayıtlarınız, istasyon imkan notlarınız, soket bildirimleriniz ve eklediğiniz fotoğraflar cihazınızda yerel olarak (AsyncStorage) saklanır. Uygulamayı cihazınızdan kaldırdığınızda tüm yerel kayıtlarınız silinir.</p>
+
+<h2>4. Üçüncü Taraf Hizmetler</h2>
+<ul>
+  <li><strong>GitHub ve Açık Operatör Servisleri:</strong> Günlük akaryakıt fiyatları (doviz.com), fiyat geçmişi, zam/indirim tahmini, elektrikli şarj tarifeleri (sarjfiyat.net &amp; EPDK), istasyon konumları ve kamuya açık canlı soket durumları buradan indirilir.</li>
+  <li><strong>OpenStreetMap (Nominatim / Overpass):</strong> Seçilen istasyonun adresini ve çevresindeki imkanları göstermek için yalnızca koordinat sorgusu yapılır.</li>
+  <li><strong>Apple Haritalar / Google Haritalar:</strong> Harita görüntüsü, uydu önizlemesi ve yol tarifi yönlendirmesi için kullanılır.</li>
+  <li><strong>Expo Push Service:</strong> Yalnızca bildirim izni verdiğinizde anonim cihaz bildirim belirteci üzerinden uyarı iletimi için kullanılır.</li>
+</ul>
+
+<h2>5. Çocukların Gizliliği</h2>
+<p>OtoYakıt 13 yaşın altındaki çocuklardan bilerek herhangi bir kişisel veri toplamaz.</p>
+
+<h2>6. İletişim</h2>
+<p>Gizlilik konusundaki soru ve talepleriniz için: <a href="mailto:kakmese07@gmail.com">kakmese07@gmail.com</a></p>
+<p style="margin-top:32px;color:#626D67;font-size:12px">© 2026 Kadir Akmeşe · OtoYakıt</p>
 </body>
 </html>

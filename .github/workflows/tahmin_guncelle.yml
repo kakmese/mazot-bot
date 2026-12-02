@@ -37,11 +37,18 @@ jobs:
       - name: Tahmini Hesapla
         run: python tahmin.py || echo "::warning::Tahmin hesaplanamadı, eski tahmin.json korunuyor."
 
+      - name: Push Bildirimleri (tanımlıysa)
+        env:
+          PUSH_TOKENS_JSON: ${{ secrets.PUSH_TOKENS_JSON }}
+          PUSH_TOKENS_URL: ${{ secrets.PUSH_TOKENS_URL }}
+          PUSH_API_SECRET: ${{ secrets.PUSH_API_SECRET }}
+        run: python araclar/bildirim_gonder.py || echo "::warning::Bildirim gönderimi atlandı."
+
       - name: Değişiklikleri Kaydet ve Gönder
         run: |
           git config --global user.name 'MazotBot'
           git config --global user.email 'bot@mazotapp.com'
-          git add tahmin.json 2>/dev/null || true
+          git add tahmin.json son_bildirim.json 2>/dev/null || true
           if git diff --staged --quiet; then
             echo "Tahminde değişiklik yok."
           else

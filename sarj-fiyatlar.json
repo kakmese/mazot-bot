@@ -1,0 +1,3023 @@
+{
+  "v": 1,
+  "ornekVeri": false,
+  "guncelleme": "02.12.2026 10:24",
+  "guncelleme_iso": "2026-12-02T10:24:46.435797+03:00",
+  "kaynak": "sarjfiyat.net + EPDK ağları (TL/kWh, KDV dahil)",
+  "not": "Fiyatlar ülke/operatör genelidir; üye olmayan kullanıcıya en fazla %25 fark uygulanabilir. Lokasyona göre değişebilir.",
+  "en_ucuz": {
+    "ac": 1.74,
+    "dc_standart": 7.7,
+    "dc_hizli": 7.7,
+    "dc_ultra": 7.7
+  },
+  "operatorler": [
+    {
+      "id": "trugo",
+      "ad": "Trugo",
+      "adres": "https://www.trugo.com.tr",
+      "kisa": "TR",
+      "renk": "#008B9A",
+      "ac": 9.95,
+      "dc_standart": 12.49,
+      "dc_hizli": 14.98,
+      "dc_ultra": 16.49,
+      "dc": 12.49,
+      "dcYuksek": 14.98,
+      "maxKw": 300,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "esarj",
+      "ad": "Eşarj",
+      "adres": "https://esarj.com",
+      "kisa": "EŞ",
+      "renk": "#3949AB",
+      "ac": 9.9,
+      "dc_standart": 9.9,
+      "dc_hizli": 11.9,
+      "dc_ultra": 13.5,
+      "dc": 9.9,
+      "dcYuksek": 11.9,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2",
+        "CHAdeMO"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "zes",
+      "ad": "ZES",
+      "adres": "https://zes.net",
+      "kisa": "ZS",
+      "renk": "#004B87",
+      "ac": 9.99,
+      "dc_standart": 12.99,
+      "dc_hizli": 14.49,
+      "dc_ultra": 16.49,
+      "dc": 12.99,
+      "dcYuksek": 14.49,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2",
+        "CHAdeMO"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "sharz",
+      "ad": "Sharz.net",
+      "adres": "https://sharz.net",
+      "kisa": "SH",
+      "renk": "#1A233A",
+      "ac": 9.49,
+      "dc_standart": 8.99,
+      "dc_hizli": 9.99,
+      "dc_ultra": 10.99,
+      "dc": 8.99,
+      "dcYuksek": 9.99,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2",
+        "CHAdeMO"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "voltrun",
+      "ad": "Voltrun",
+      "adres": "https://voltrun.com",
+      "kisa": "VR",
+      "renk": "#1E88E5",
+      "ac": 9.9,
+      "dc_standart": 11.9,
+      "dc_hizli": 12.9,
+      "dc_ultra": null,
+      "dc": 11.9,
+      "dcYuksek": 12.9,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2",
+        "CHAdeMO"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "astor",
+      "ad": "Astor Şarj",
+      "adres": "https://astorsarj.com.tr",
+      "kisa": "AS",
+      "renk": "#1B5E20",
+      "ac": 9.49,
+      "dc_standart": 8.99,
+      "dc_hizli": 12.49,
+      "dc_ultra": null,
+      "dc": 8.99,
+      "dcYuksek": 12.49,
+      "maxKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "wat",
+      "ad": "Wat Mobilite",
+      "adres": "https://watmobilite.com",
+      "kisa": "WT",
+      "renk": "#111111",
+      "ac": 10.99,
+      "dc_standart": 12.99,
+      "dc_hizli": 14.49,
+      "dc_ultra": null,
+      "dc": 12.99,
+      "dcYuksek": 14.49,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "aksa",
+      "ad": "Aksa Şarj",
+      "adres": "https://aksasarj.com.tr",
+      "kisa": "AK",
+      "renk": "#005BAC",
+      "ac": 9.9,
+      "dc_standart": 12.49,
+      "dc_hizli": 13.49,
+      "dc_ultra": 13.49,
+      "dc": 12.49,
+      "dcYuksek": 13.49,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "shell",
+      "ad": "Shell Recharge",
+      "adres": "https://www.shell.com.tr",
+      "kisa": "SR",
+      "renk": "#DD1D21",
+      "ac": 11.5,
+      "dc_standart": 12.5,
+      "dc_hizli": 13.5,
+      "dc_ultra": 13.99,
+      "dc": 12.5,
+      "dcYuksek": 13.5,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2",
+        "CHAdeMO"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "po",
+      "ad": "PO E-Power",
+      "adres": "https://www.petrolofisi.com.tr",
+      "kisa": "PO",
+      "renk": "#C62828",
+      "ac": 8.99,
+      "dc_standart": 9.5,
+      "dc_hizli": 9.5,
+      "dc_ultra": null,
+      "dc": 9.5,
+      "dcYuksek": 9.5,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "otopriz",
+      "ad": "Otopriz",
+      "adres": "https://otopriz.com.tr",
+      "kisa": "OP",
+      "renk": "#101B3B",
+      "ac": 9.9,
+      "dc_standart": 13.9,
+      "dc_hizli": 13.9,
+      "dc_ultra": null,
+      "dc": 13.9,
+      "dcYuksek": 13.9,
+      "maxKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "tuncmatik",
+      "ad": "Tunçmatik Charge",
+      "adres": "https://tuncmatikcharge.com",
+      "kisa": "TM",
+      "renk": "#F26522",
+      "ac": 10.99,
+      "dc_standart": 15.49,
+      "dc_hizli": 15.49,
+      "dc_ultra": null,
+      "dc": 15.49,
+      "dcYuksek": 15.49,
+      "maxKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "beefull",
+      "ad": "Beefull",
+      "adres": "https://beefull.com",
+      "kisa": "BF",
+      "renk": "#F57C00",
+      "ac": 8.29,
+      "dc_standart": 10.99,
+      "dc_hizli": 11.99,
+      "dc_ultra": 12.99,
+      "dc": 10.99,
+      "dcYuksek": 11.99,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "evbee",
+      "ad": "EV-Bee",
+      "adres": "https://ev-bee.com",
+      "kisa": "EB",
+      "renk": "#F59E0B",
+      "ac": 9.95,
+      "dc_standart": 14.98,
+      "dc_hizli": null,
+      "dc_ultra": null,
+      "dc": 14.98,
+      "dcYuksek": null,
+      "maxKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "otojet",
+      "ad": "Oto-Jet",
+      "adres": "https://oto-jet.com.tr",
+      "kisa": "OJ",
+      "renk": "#00838F",
+      "ac": 6.99,
+      "dc_standart": 10.49,
+      "dc_hizli": 7.99,
+      "dc_ultra": null,
+      "dc": 10.49,
+      "dcYuksek": 7.99,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "volti",
+      "ad": "Volti",
+      "adres": "https://volti.com",
+      "kisa": "VL",
+      "renk": "#0077B6",
+      "ac": 9.99,
+      "dc_standart": 9.99,
+      "dc_hizli": 15.7,
+      "dc_ultra": null,
+      "dc": 9.99,
+      "dcYuksek": 15.7,
+      "maxKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "elaris",
+      "ad": "Elaris",
+      "adres": "https://elaris.com.tr",
+      "kisa": "EL",
+      "renk": "#9B112B",
+      "ac": 8.49,
+      "dc_standart": 10.0,
+      "dc_hizli": 9.49,
+      "dc_ultra": null,
+      "dc": 10.0,
+      "dcYuksek": 9.49,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "enyakit",
+      "ad": "Enyakıt",
+      "adres": "https://www.enyakit.com.tr",
+      "kisa": "EY",
+      "renk": "#D32F2F",
+      "ac": 14.9,
+      "dc_standart": 14.9,
+      "dc_hizli": 14.9,
+      "dc_ultra": null,
+      "dc": 14.9,
+      "dcYuksek": 14.9,
+      "maxKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "5sarj",
+      "ad": "5Şarj",
+      "adres": "https://5sarj.com",
+      "kisa": "5Ş",
+      "renk": "#E65100",
+      "ac": 8.99,
+      "dc_standart": 15.9,
+      "dc_hizli": 13.99,
+      "dc_ultra": null,
+      "dc": 15.9,
+      "dcYuksek": 13.99,
+      "maxKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "onlife",
+      "ad": "Onlife Charge",
+      "adres": "https://onlifecharge.com",
+      "kisa": "OL",
+      "renk": "#4CAF50",
+      "ac": 9.49,
+      "dc_standart": 12.99,
+      "dc_hizli": 12.99,
+      "dc_ultra": null,
+      "dc": 12.99,
+      "dcYuksek": 12.99,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "miggo",
+      "ad": "MIGGO",
+      "adres": "https://miggo.com.tr",
+      "kisa": "MG",
+      "renk": "#0D3B2E",
+      "ac": 7.5,
+      "dc_standart": 8.9,
+      "dc_hizli": 12.5,
+      "dc_ultra": null,
+      "dc": 8.9,
+      "dcYuksek": 12.5,
+      "maxKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "lumicle",
+      "ad": "Lumicle",
+      "adres": "https://lumicle.com",
+      "kisa": "LM",
+      "renk": "#2E7D32",
+      "ac": 7.99,
+      "dc_standart": 8.99,
+      "dc_hizli": 13.49,
+      "dc_ultra": null,
+      "dc": 8.99,
+      "dcYuksek": 13.49,
+      "maxKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "gioev",
+      "ad": "GIO EV",
+      "adres": "https://gioev.com",
+      "kisa": "GI",
+      "renk": "#0B4F6C",
+      "ac": 1.74,
+      "dc_standart": 9.99,
+      "dc_hizli": 12.99,
+      "dc_ultra": 13.73,
+      "dc": 9.99,
+      "dcYuksek": 12.99,
+      "maxKw": 240,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "oncharge",
+      "ad": "OnCharge",
+      "adres": "https://oncharge.com.tr",
+      "kisa": "OC",
+      "renk": "#5E2B86",
+      "ac": 9.99,
+      "dc_standart": 13.5,
+      "dc_hizli": 13.5,
+      "dc_ultra": null,
+      "dc": 13.5,
+      "dcYuksek": 13.5,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "ovolt",
+      "ad": "Ovolt",
+      "adres": "https://ovolt.com.tr",
+      "kisa": "OV",
+      "renk": "#0066B3",
+      "ac": 9.99,
+      "dc_standart": 10.49,
+      "dc_hizli": 10.99,
+      "dc_ultra": null,
+      "dc": 10.49,
+      "dcYuksek": 10.99,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "sarjon",
+      "ad": "Şarjon",
+      "adres": "https://sarjon.com",
+      "kisa": "ŞJ",
+      "renk": "#2E7D32",
+      "ac": 10.99,
+      "dc_standart": 10.5,
+      "dc_hizli": 13.99,
+      "dc_ultra": null,
+      "dc": 10.5,
+      "dcYuksek": 13.99,
+      "maxKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "ecobox",
+      "ad": "Ecobox",
+      "adres": "https://ecobox.com.tr",
+      "kisa": "EX",
+      "renk": "#388E3C",
+      "ac": 8.99,
+      "dc_standart": 8.5,
+      "dc_hizli": 11.9,
+      "dc_ultra": null,
+      "dc": 8.5,
+      "dcYuksek": 11.9,
+      "maxKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "geldol",
+      "ad": "GelDol",
+      "adres": "https://geldol.com",
+      "kisa": "GD",
+      "renk": "#1D34B8",
+      "ac": 9.99,
+      "dc_standart": 12.99,
+      "dc_hizli": 12.99,
+      "dc_ultra": null,
+      "dc": 12.99,
+      "dcYuksek": 12.99,
+      "maxKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "oniz",
+      "ad": "Öniz",
+      "adres": "https://oniz.com.tr",
+      "kisa": "ÖN",
+      "renk": "#0088A8",
+      "ac": 8.28,
+      "dc_standart": 9.98,
+      "dc_hizli": null,
+      "dc_ultra": null,
+      "dc": 9.98,
+      "dcYuksek": null,
+      "maxKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "mypower",
+      "ad": "Mypower Şarj",
+      "adres": "https://mypower.com.tr",
+      "kisa": "MP",
+      "renk": "#1E6BFF",
+      "ac": 11.5,
+      "dc_standart": 13.6,
+      "dc_hizli": 13.6,
+      "dc_ultra": null,
+      "dc": 13.6,
+      "dcYuksek": 13.6,
+      "maxKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "rhg",
+      "ad": "RHG Enerturk",
+      "adres": "https://rhg.com.tr",
+      "kisa": "RH",
+      "renk": "#00796B",
+      "ac": 10.99,
+      "dc_standart": 13.5,
+      "dc_hizli": 13.5,
+      "dc_ultra": null,
+      "dc": 13.5,
+      "dcYuksek": 13.5,
+      "maxKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "epsis",
+      "ad": "EPSIS",
+      "adres": "https://epsis.com.tr",
+      "kisa": "EP",
+      "renk": "#00695C",
+      "ac": 9.9,
+      "dc_standart": 12.5,
+      "dc_hizli": 12.5,
+      "dc_ultra": null,
+      "dc": 12.5,
+      "dcYuksek": 12.5,
+      "maxKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "arsima",
+      "ad": "Arsima Energy",
+      "adres": "https://arsima.com.tr",
+      "kisa": "AR",
+      "renk": "#008F4C",
+      "ac": 13.99,
+      "dc_standart": 14.99,
+      "dc_hizli": 14.99,
+      "dc_ultra": null,
+      "dc": 14.99,
+      "dcYuksek": 14.99,
+      "maxKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "fortis",
+      "ad": "FORTİS",
+      "adres": "https://fortis.com.tr",
+      "kisa": "FT",
+      "renk": "#007EA7",
+      "ac": null,
+      "dc_standart": null,
+      "dc_hizli": null,
+      "dc_ultra": null,
+      "dc": null,
+      "dcYuksek": null,
+      "maxKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "multiforce",
+      "ad": "Multiforce",
+      "adres": "https://multiforce.com.tr",
+      "kisa": "MF",
+      "renk": "#37474F",
+      "ac": 10.5,
+      "dc_standart": 13.49,
+      "dc_hizli": 13.49,
+      "dc_ultra": null,
+      "dc": 13.49,
+      "dcYuksek": 13.49,
+      "maxKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "wattarya",
+      "ad": "Wattarya",
+      "adres": "https://wattarya.com.tr",
+      "kisa": "WA",
+      "renk": "#0D47A1",
+      "ac": 9.95,
+      "dc_standart": 13.45,
+      "dc_hizli": 13.45,
+      "dc_ultra": null,
+      "dc": 13.45,
+      "dcYuksek": 13.45,
+      "maxKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "dcharge",
+      "ad": "DCharge",
+      "adres": "https://dcharge.com.tr",
+      "kisa": "DC",
+      "renk": "#009688",
+      "ac": 10.9,
+      "dc_standart": 14.9,
+      "dc_hizli": 14.9,
+      "dc_ultra": null,
+      "dc": 14.9,
+      "dcYuksek": 14.9,
+      "maxKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "santa",
+      "ad": "SANTA",
+      "adres": "https://santa.com.tr",
+      "kisa": "SA",
+      "renk": "#3E2753",
+      "ac": null,
+      "dc_standart": null,
+      "dc_hizli": null,
+      "dc_ultra": null,
+      "dc": null,
+      "dcYuksek": null,
+      "maxKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "mywest",
+      "ad": "MYWEST",
+      "adres": "https://mywest.com.tr",
+      "kisa": "MW",
+      "renk": "#0D47A1",
+      "ac": null,
+      "dc_standart": null,
+      "dc_hizli": null,
+      "dc_ultra": null,
+      "dc": null,
+      "dcYuksek": null,
+      "maxKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "wisecar",
+      "ad": "WiseCar",
+      "adres": "https://wisecar.com.tr",
+      "kisa": "WC",
+      "renk": "#009640",
+      "ac": null,
+      "dc_standart": null,
+      "dc_hizli": null,
+      "dc_ultra": null,
+      "dc": null,
+      "dcYuksek": null,
+      "maxKw": 120,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "ECON",
+      "ad": "ECON",
+      "adres": null,
+      "kisa": "EC",
+      "renk": "#C62828",
+      "ac": 9.99,
+      "dc_standart": 12.49,
+      "dc_hizli": 12.49,
+      "dc_ultra": 12.49,
+      "dc": 12.49,
+      "dcYuksek": 12.49,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Efish",
+      "ad": "Efish",
+      "adres": null,
+      "kisa": "EF",
+      "renk": "#D84315",
+      "ac": 10.99,
+      "dc_standart": 15.99,
+      "dc_hizli": 15.99,
+      "dc_ultra": 15.99,
+      "dc": 15.99,
+      "dcYuksek": 15.99,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "E-mod",
+      "ad": "E-mod",
+      "adres": null,
+      "kisa": "EM",
+      "renk": "#00838F",
+      "ac": 11.11,
+      "dc_standart": 13.61,
+      "dc_hizli": 13.61,
+      "dc_ultra": 13.61,
+      "dc": 13.61,
+      "dcYuksek": 13.61,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Fast-Go",
+      "ad": "Fast-Go",
+      "adres": null,
+      "kisa": "FG",
+      "renk": "#2E7D32",
+      "ac": 9.49,
+      "dc_standart": 12.49,
+      "dc_hizli": 12.49,
+      "dc_ultra": 12.49,
+      "dc": 12.49,
+      "dcYuksek": 12.49,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "FixCharge",
+      "ad": "FixCharge",
+      "adres": null,
+      "kisa": "Fİ",
+      "renk": "#1565C0",
+      "ac": 9.98,
+      "dc_standart": 14.98,
+      "dc_hizli": 14.98,
+      "dc_ultra": 14.98,
+      "dc": 14.98,
+      "dcYuksek": 14.98,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "İ-Şarj",
+      "ad": "İ-Şarj",
+      "adres": null,
+      "kisa": "İŞ",
+      "renk": "#6A1B9A",
+      "ac": 9.98,
+      "dc_standart": 13.49,
+      "dc_hizli": 13.49,
+      "dc_ultra": 13.49,
+      "dc": 13.49,
+      "dcYuksek": 13.49,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Magicline",
+      "ad": "Magicline",
+      "adres": null,
+      "kisa": "MA",
+      "renk": "#283593",
+      "ac": 8.2,
+      "dc_standart": 9.9,
+      "dc_hizli": 9.9,
+      "dc_ultra": 9.9,
+      "dc": 9.9,
+      "dcYuksek": 9.9,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Meis",
+      "ad": "Meis",
+      "adres": null,
+      "kisa": "ME",
+      "renk": "#C62828",
+      "ac": 9.5,
+      "dc_standart": 12.9,
+      "dc_hizli": 12.9,
+      "dc_ultra": 12.9,
+      "dc": 12.9,
+      "dcYuksek": 12.9,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Neva Şarj",
+      "ad": "Neva Şarj",
+      "adres": null,
+      "kisa": "NŞ",
+      "renk": "#0B667A",
+      "ac": 9.9,
+      "dc_standart": 13.9,
+      "dc_hizli": 13.9,
+      "dc_ultra": 13.9,
+      "dc": 13.9,
+      "dcYuksek": 13.9,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Obisarj",
+      "ad": "Obisarj",
+      "adres": null,
+      "kisa": "OB",
+      "renk": "#00838F",
+      "ac": 10.99,
+      "dc_standart": 15.95,
+      "dc_hizli": 15.95,
+      "dc_ultra": 15.95,
+      "dc": 15.95,
+      "dcYuksek": 15.95,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Otowatt",
+      "ad": "Otowatt",
+      "adres": null,
+      "kisa": "OT",
+      "renk": "#283593",
+      "ac": 10.99,
+      "dc_standart": 13.99,
+      "dc_hizli": 13.99,
+      "dc_ultra": 13.99,
+      "dc": 13.99,
+      "dcYuksek": 13.99,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Powerşarj",
+      "ad": "Powerşarj",
+      "adres": null,
+      "kisa": "PO",
+      "renk": "#00695C",
+      "ac": 11.19,
+      "dc_standart": 13.99,
+      "dc_hizli": 13.99,
+      "dc_ultra": 13.99,
+      "dc": 13.99,
+      "dcYuksek": 13.99,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Spark",
+      "ad": "Spark",
+      "adres": null,
+      "kisa": "SP",
+      "renk": "#0B667A",
+      "ac": 8.99,
+      "dc_standart": 12.39,
+      "dc_hizli": 12.39,
+      "dc_ultra": 12.39,
+      "dc": 12.39,
+      "dcYuksek": 12.39,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Swapp",
+      "ad": "Swapp",
+      "adres": null,
+      "kisa": "SW",
+      "renk": "#37474F",
+      "ac": 8.0,
+      "dc_standart": 10.0,
+      "dc_hizli": 10.0,
+      "dc_ultra": 10.0,
+      "dc": 10.0,
+      "dcYuksek": 10.0,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Vale",
+      "ad": "Vale",
+      "adres": null,
+      "kisa": "VA",
+      "renk": "#37474F",
+      "ac": 11.49,
+      "dc_standart": 16.49,
+      "dc_hizli": 16.49,
+      "dc_ultra": 16.49,
+      "dc": 16.49,
+      "dcYuksek": 16.49,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "360° Enerji",
+      "ad": "360° Enerji",
+      "adres": null,
+      "kisa": "3E",
+      "renk": "#2E7D32",
+      "ac": 9.49,
+      "dc_standart": 12.49,
+      "dc_hizli": 12.49,
+      "dc_ultra": 12.49,
+      "dc": 12.49,
+      "dcYuksek": 12.49,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Adze",
+      "ad": "Adze",
+      "adres": null,
+      "kisa": "AD",
+      "renk": "#D84315",
+      "ac": 9.4,
+      "dc_standart": 13.4,
+      "dc_hizli": 13.4,
+      "dc_ultra": 13.4,
+      "dc": 13.4,
+      "dcYuksek": 13.4,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "AOS Technology",
+      "ad": "AOS Technology",
+      "adres": null,
+      "kisa": "AT",
+      "renk": "#283593",
+      "ac": 10.9,
+      "dc_standart": 14.9,
+      "dc_hizli": 14.9,
+      "dc_ultra": 14.9,
+      "dc": 14.9,
+      "dcYuksek": 14.9,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Arcona",
+      "ad": "Arcona",
+      "adres": null,
+      "kisa": "AR",
+      "renk": "#D84315",
+      "ac": 9.9,
+      "dc_standart": 12.95,
+      "dc_hizli": 12.95,
+      "dc_ultra": 12.95,
+      "dc": 12.95,
+      "dcYuksek": 12.95,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Onizsarj",
+      "ad": "Onizsarj",
+      "adres": null,
+      "kisa": "ON",
+      "renk": "#6A1B9A",
+      "ac": 9.9,
+      "dc_standart": 13.95,
+      "dc_hizli": 13.95,
+      "dc_ultra": 13.95,
+      "dc": 13.95,
+      "dcYuksek": 13.95,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Tora Şarj",
+      "ad": "Tora Şarj",
+      "adres": null,
+      "kisa": "TŞ",
+      "renk": "#1565C0",
+      "ac": 9.99,
+      "dc_standart": 13.49,
+      "dc_hizli": 13.49,
+      "dc_ultra": 13.49,
+      "dc": 13.49,
+      "dcYuksek": 13.49,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "ŞarjStop",
+      "ad": "ŞarjStop",
+      "adres": null,
+      "kisa": "ŞA",
+      "renk": "#0B667A",
+      "ac": 9.99,
+      "dc_standart": 12.99,
+      "dc_hizli": 12.99,
+      "dc_ultra": 12.99,
+      "dc": 12.99,
+      "dcYuksek": 12.99,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Turuncu Şarj",
+      "ad": "Turuncu Şarj",
+      "adres": null,
+      "kisa": "TŞ",
+      "renk": "#00695C",
+      "ac": 9.49,
+      "dc_standart": 12.0,
+      "dc_hizli": 12.0,
+      "dc_ultra": 12.0,
+      "dc": 12.0,
+      "dcYuksek": 12.0,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Köfteci Yusuf",
+      "ad": "Köfteci Yusuf",
+      "adres": null,
+      "kisa": "KY",
+      "renk": "#D84315",
+      "ac": 9.95,
+      "dc_standart": 14.98,
+      "dc_hizli": 14.98,
+      "dc_ultra": 14.98,
+      "dc": 14.98,
+      "dcYuksek": 14.98,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Zeplin Enerji",
+      "ad": "Zeplin Enerji",
+      "adres": null,
+      "kisa": "ZE",
+      "renk": "#C62828",
+      "ac": 9.5,
+      "dc_standart": 12.0,
+      "dc_hizli": 12.0,
+      "dc_ultra": 12.0,
+      "dc": 12.0,
+      "dcYuksek": 12.0,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Solargize",
+      "ad": "Solargize",
+      "adres": null,
+      "kisa": "SO",
+      "renk": "#2E7D32",
+      "ac": 9.99,
+      "dc_standart": 11.99,
+      "dc_hizli": 11.99,
+      "dc_ultra": 11.99,
+      "dc": 11.99,
+      "dcYuksek": 11.99,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Tesla",
+      "ad": "Tesla",
+      "adres": null,
+      "kisa": "TE",
+      "renk": "#283593",
+      "ac": null,
+      "dc_standart": 13.0,
+      "dc_hizli": 13.0,
+      "dc_ultra": 13.0,
+      "dc": 13.0,
+      "dcYuksek": 13.0,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "MEG",
+      "ad": "MEG",
+      "adres": null,
+      "kisa": "ME",
+      "renk": "#D84315",
+      "ac": 8.99,
+      "dc_standart": 10.49,
+      "dc_hizli": 10.49,
+      "dc_ultra": 10.49,
+      "dc": 10.49,
+      "dcYuksek": 10.49,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Q Charge",
+      "ad": "Q Charge",
+      "adres": null,
+      "kisa": "QC",
+      "renk": "#2E7D32",
+      "ac": 9.95,
+      "dc_standart": 15.36,
+      "dc_hizli": 15.36,
+      "dc_ultra": 15.36,
+      "dc": 15.36,
+      "dcYuksek": 15.36,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Wattreise",
+      "ad": "Wattreise",
+      "adres": null,
+      "kisa": "WA",
+      "renk": "#6A1B9A",
+      "ac": 10.49,
+      "dc_standart": 13.64,
+      "dc_hizli": 13.64,
+      "dc_ultra": 13.64,
+      "dc": 13.64,
+      "dcYuksek": 13.64,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "ŞarjMatik",
+      "ad": "ŞarjMatik",
+      "adres": null,
+      "kisa": "ŞA",
+      "renk": "#37474F",
+      "ac": 9.99,
+      "dc_standart": 12.5,
+      "dc_hizli": 12.5,
+      "dc_ultra": 12.5,
+      "dc": 12.5,
+      "dcYuksek": 12.5,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Ecojet",
+      "ad": "Ecojet",
+      "adres": null,
+      "kisa": "EC",
+      "renk": "#37474F",
+      "ac": 9.99,
+      "dc_standart": 12.99,
+      "dc_hizli": 12.99,
+      "dc_ultra": 12.99,
+      "dc": 12.99,
+      "dcYuksek": 12.99,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Pilstop",
+      "ad": "Pilstop",
+      "adres": null,
+      "kisa": "Pİ",
+      "renk": "#00695C",
+      "ac": 9.95,
+      "dc_standart": 14.98,
+      "dc_hizli": 14.98,
+      "dc_ultra": 14.98,
+      "dc": 14.98,
+      "dcYuksek": 14.98,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Monokon",
+      "ad": "Monokon",
+      "adres": null,
+      "kisa": "MO",
+      "renk": "#0B667A",
+      "ac": 9.5,
+      "dc_standart": 12.5,
+      "dc_hizli": 12.5,
+      "dc_ultra": 12.5,
+      "dc": 12.5,
+      "dcYuksek": 12.5,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Vilampo",
+      "ad": "Vilampo",
+      "adres": null,
+      "kisa": "Vİ",
+      "renk": "#00838F",
+      "ac": 10.39,
+      "dc_standart": 12.89,
+      "dc_hizli": 12.89,
+      "dc_ultra": 12.89,
+      "dc": 12.89,
+      "dcYuksek": 12.89,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "E4 Şarj",
+      "ad": "E4 Şarj",
+      "adres": null,
+      "kisa": "EŞ",
+      "renk": "#C62828",
+      "ac": 10.99,
+      "dc_standart": 15.99,
+      "dc_hizli": 15.99,
+      "dc_ultra": 15.99,
+      "dc": 15.99,
+      "dcYuksek": 15.99,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Green Şarj",
+      "ad": "Green Şarj",
+      "adres": null,
+      "kisa": "GŞ",
+      "renk": "#0B667A",
+      "ac": 8.49,
+      "dc_standart": 12.49,
+      "dc_hizli": 12.49,
+      "dc_ultra": 12.49,
+      "dc": 12.49,
+      "dcYuksek": 12.49,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Pirim Şarj",
+      "ad": "Pirim Şarj",
+      "adres": null,
+      "kisa": "PŞ",
+      "renk": "#6A1B9A",
+      "ac": 9.49,
+      "dc_standart": 12.49,
+      "dc_hizli": 12.49,
+      "dc_ultra": 12.49,
+      "dc": 12.49,
+      "dcYuksek": 12.49,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Carbonage",
+      "ad": "Carbonage",
+      "adres": null,
+      "kisa": "CA",
+      "renk": "#D84315",
+      "ac": 10.99,
+      "dc_standart": 15.49,
+      "dc_hizli": 15.49,
+      "dc_ultra": 15.49,
+      "dc": 15.49,
+      "dcYuksek": 15.49,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Solar Şarj",
+      "ad": "Solar Şarj",
+      "adres": null,
+      "kisa": "SŞ",
+      "renk": "#00838F",
+      "ac": 12.99,
+      "dc_standart": 16.49,
+      "dc_hizli": 16.49,
+      "dc_ultra": 16.49,
+      "dc": 16.49,
+      "dcYuksek": 16.49,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "3a Şarj",
+      "ad": "3a Şarj",
+      "adres": null,
+      "kisa": "3Ş",
+      "renk": "#2E7D32",
+      "ac": 7.95,
+      "dc_standart": 10.95,
+      "dc_hizli": 10.95,
+      "dc_ultra": 10.95,
+      "dc": 10.95,
+      "dcYuksek": 10.95,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "GSM Charge",
+      "ad": "GSM Charge",
+      "adres": null,
+      "kisa": "GC",
+      "renk": "#C62828",
+      "ac": 9.99,
+      "dc_standart": 11.99,
+      "dc_hizli": 11.99,
+      "dc_ultra": 11.99,
+      "dc": 11.99,
+      "dcYuksek": 11.99,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Voltgo",
+      "ad": "Voltgo",
+      "adres": null,
+      "kisa": "VO",
+      "renk": "#283593",
+      "ac": 9.5,
+      "dc_standart": 12.4,
+      "dc_hizli": 12.4,
+      "dc_ultra": 12.4,
+      "dc": 12.4,
+      "dcYuksek": 12.4,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "G-Charge",
+      "ad": "G-Charge",
+      "adres": null,
+      "kisa": "GC",
+      "renk": "#283593",
+      "ac": 7.8,
+      "dc_standart": 9.8,
+      "dc_hizli": 9.8,
+      "dc_ultra": 9.8,
+      "dc": 9.8,
+      "dcYuksek": 9.8,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "MYZ Co Charge",
+      "ad": "MYZ Co Charge",
+      "adres": null,
+      "kisa": "MC",
+      "renk": "#00695C",
+      "ac": 9.9,
+      "dc_standart": 13.9,
+      "dc_hizli": 13.9,
+      "dc_ultra": 13.9,
+      "dc": 13.9,
+      "dcYuksek": 13.9,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Geta Charge",
+      "ad": "Geta Charge",
+      "adres": null,
+      "kisa": "GC",
+      "renk": "#D84315",
+      "ac": 9.9,
+      "dc_standart": 13.9,
+      "dc_hizli": 13.9,
+      "dc_ultra": 13.9,
+      "dc": 13.9,
+      "dcYuksek": 13.9,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Green Science",
+      "ad": "Green Science",
+      "adres": null,
+      "kisa": "GS",
+      "renk": "#0B667A",
+      "ac": 8.9,
+      "dc_standart": 11.9,
+      "dc_hizli": 11.9,
+      "dc_ultra": 11.9,
+      "dc": 11.9,
+      "dcYuksek": 11.9,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "U-Şarj",
+      "ad": "U-Şarj",
+      "adres": null,
+      "kisa": "UŞ",
+      "renk": "#D84315",
+      "ac": 9.95,
+      "dc_standart": 12.9,
+      "dc_hizli": 12.9,
+      "dc_ultra": 12.9,
+      "dc": 12.9,
+      "dcYuksek": 12.9,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "MyCharge",
+      "ad": "MyCharge",
+      "adres": null,
+      "kisa": "MY",
+      "renk": "#37474F",
+      "ac": 9.81,
+      "dc_standart": 13.0,
+      "dc_hizli": 13.0,
+      "dc_ultra": 13.0,
+      "dc": 13.0,
+      "dcYuksek": 13.0,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Pleco",
+      "ad": "Pleco",
+      "adres": null,
+      "kisa": "PL",
+      "renk": "#37474F",
+      "ac": 10.99,
+      "dc_standart": 14.49,
+      "dc_hizli": 14.49,
+      "dc_ultra": 14.49,
+      "dc": 14.49,
+      "dcYuksek": 14.49,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Acropol",
+      "ad": "Acropol",
+      "adres": null,
+      "kisa": "AC",
+      "renk": "#00838F",
+      "ac": 11.21,
+      "dc_standart": 13.88,
+      "dc_hizli": 13.88,
+      "dc_ultra": 13.88,
+      "dc": 13.88,
+      "dcYuksek": 13.88,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Asplus",
+      "ad": "Asplus",
+      "adres": null,
+      "kisa": "AS",
+      "renk": "#00695C",
+      "ac": 9.49,
+      "dc_standart": 13.9,
+      "dc_hizli": 13.9,
+      "dc_ultra": 13.9,
+      "dc": 13.9,
+      "dcYuksek": 13.9,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Mercury Şarj",
+      "ad": "Mercury Şarj",
+      "adres": null,
+      "kisa": "MŞ",
+      "renk": "#283593",
+      "ac": 10.99,
+      "dc_standart": 13.49,
+      "dc_hizli": 13.49,
+      "dc_ultra": 13.49,
+      "dc": 13.49,
+      "dcYuksek": 13.49,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Sunlight",
+      "ad": "Sunlight",
+      "adres": null,
+      "kisa": "SU",
+      "renk": "#1565C0",
+      "ac": 11.4,
+      "dc_standart": 14.88,
+      "dc_hizli": 14.88,
+      "dc_ultra": 14.88,
+      "dc": 14.88,
+      "dcYuksek": 14.88,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Royal Chargers",
+      "ad": "Royal Chargers",
+      "adres": null,
+      "kisa": "RC",
+      "renk": "#1565C0",
+      "ac": 9.9,
+      "dc_standart": 13.75,
+      "dc_hizli": 13.75,
+      "dc_ultra": 13.75,
+      "dc": 13.75,
+      "dcYuksek": 13.75,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Porty",
+      "ad": "Porty",
+      "adres": null,
+      "kisa": "PO",
+      "renk": "#00695C",
+      "ac": 8.4,
+      "dc_standart": 9.9,
+      "dc_hizli": 9.9,
+      "dc_ultra": 9.9,
+      "dc": 9.9,
+      "dcYuksek": 9.9,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Ekoşarj",
+      "ad": "Ekoşarj",
+      "adres": null,
+      "kisa": "EK",
+      "renk": "#6A1B9A",
+      "ac": 10.49,
+      "dc_standart": 14.49,
+      "dc_hizli": 14.49,
+      "dc_ultra": 14.49,
+      "dc": 14.49,
+      "dcYuksek": 14.49,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Bölgem Mobilite",
+      "ad": "Bölgem Mobilite",
+      "adres": null,
+      "kisa": "BM",
+      "renk": "#1565C0",
+      "ac": 9.59,
+      "dc_standart": 12.39,
+      "dc_hizli": 12.39,
+      "dc_ultra": 12.39,
+      "dc": 12.39,
+      "dcYuksek": 12.39,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Varr",
+      "ad": "Varr",
+      "adres": null,
+      "kisa": "VA",
+      "renk": "#2E7D32",
+      "ac": 9.9,
+      "dc_standart": 14.9,
+      "dc_hizli": 14.9,
+      "dc_ultra": 14.9,
+      "dc": 14.9,
+      "dcYuksek": 14.9,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Hızzlan",
+      "ad": "Hızzlan",
+      "adres": null,
+      "kisa": "HI",
+      "renk": "#0B667A",
+      "ac": 9.99,
+      "dc_standart": 12.99,
+      "dc_hizli": 12.99,
+      "dc_ultra": 12.99,
+      "dc": 12.99,
+      "dcYuksek": 12.99,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "ŞarjTak",
+      "ad": "ŞarjTak",
+      "adres": null,
+      "kisa": "ŞA",
+      "renk": "#2E7D32",
+      "ac": 10.99,
+      "dc_standart": 14.99,
+      "dc_hizli": 14.99,
+      "dc_ultra": 14.99,
+      "dc": 14.99,
+      "dcYuksek": 14.99,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Sky World",
+      "ad": "Sky World",
+      "adres": null,
+      "kisa": "SW",
+      "renk": "#D84315",
+      "ac": 9.49,
+      "dc_standart": 11.99,
+      "dc_hizli": 11.99,
+      "dc_ultra": 11.99,
+      "dc": 11.99,
+      "dcYuksek": 11.99,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "MKS Şarj",
+      "ad": "MKS Şarj",
+      "adres": null,
+      "kisa": "MŞ",
+      "renk": "#6A1B9A",
+      "ac": 9.49,
+      "dc_standart": 13.99,
+      "dc_hizli": 13.99,
+      "dc_ultra": 13.99,
+      "dc": 13.99,
+      "dcYuksek": 13.99,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Biogreen",
+      "ad": "Biogreen",
+      "adres": null,
+      "kisa": "Bİ",
+      "renk": "#00695C",
+      "ac": 9.99,
+      "dc_standart": 12.9,
+      "dc_hizli": 12.9,
+      "dc_ultra": 12.9,
+      "dc": 12.9,
+      "dcYuksek": 12.9,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "KRN Enerji",
+      "ad": "KRN Enerji",
+      "adres": null,
+      "kisa": "KE",
+      "renk": "#1565C0",
+      "ac": 9.98,
+      "dc_standart": 12.98,
+      "dc_hizli": 12.98,
+      "dc_ultra": 12.98,
+      "dc": 12.98,
+      "dcYuksek": 12.98,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "KES Şarj",
+      "ad": "KES Şarj",
+      "adres": null,
+      "kisa": "KŞ",
+      "renk": "#00695C",
+      "ac": 11.0,
+      "dc_standart": 13.0,
+      "dc_hizli": 13.0,
+      "dc_ultra": 13.0,
+      "dc": 13.0,
+      "dcYuksek": 13.0,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Electrise",
+      "ad": "Electrise",
+      "adres": null,
+      "kisa": "EL",
+      "renk": "#283593",
+      "ac": 8.5,
+      "dc_standart": 11.0,
+      "dc_hizli": 11.0,
+      "dc_ultra": 11.0,
+      "dc": 11.0,
+      "dcYuksek": 11.0,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "TEDY",
+      "ad": "TEDY",
+      "adres": null,
+      "kisa": "TE",
+      "renk": "#00838F",
+      "ac": 9.9,
+      "dc_standart": 12.9,
+      "dc_hizli": 12.9,
+      "dc_ultra": 12.9,
+      "dc": 12.9,
+      "dcYuksek": 12.9,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "FZY Energy",
+      "ad": "FZY Energy",
+      "adres": null,
+      "kisa": "FE",
+      "renk": "#2E7D32",
+      "ac": 9.9,
+      "dc_standart": 12.3,
+      "dc_hizli": 12.3,
+      "dc_ultra": 12.3,
+      "dc": 12.3,
+      "dcYuksek": 12.3,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "B-Charge",
+      "ad": "B-Charge",
+      "adres": null,
+      "kisa": "BC",
+      "renk": "#C62828",
+      "ac": 9.5,
+      "dc_standart": 11.9,
+      "dc_hizli": 11.9,
+      "dc_ultra": 11.9,
+      "dc": 11.9,
+      "dcYuksek": 11.9,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Toger",
+      "ad": "Toger",
+      "adres": null,
+      "kisa": "TO",
+      "renk": "#00838F",
+      "ac": 9.9,
+      "dc_standart": 13.39,
+      "dc_hizli": 13.39,
+      "dc_ultra": 13.39,
+      "dc": 13.39,
+      "dcYuksek": 13.39,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Voltup",
+      "ad": "Voltup",
+      "adres": null,
+      "kisa": "VO",
+      "renk": "#0B667A",
+      "ac": 8.9,
+      "dc_standart": 11.4,
+      "dc_hizli": 11.4,
+      "dc_ultra": 11.4,
+      "dc": 11.4,
+      "dcYuksek": 11.4,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Verdepunto",
+      "ad": "Verdepunto",
+      "adres": null,
+      "kisa": "VE",
+      "renk": "#2E7D32",
+      "ac": 9.49,
+      "dc_standart": 12.49,
+      "dc_hizli": 12.49,
+      "dc_ultra": 12.49,
+      "dc": 12.49,
+      "dcYuksek": 12.49,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "TÜVTÜRK",
+      "ad": "TÜVTÜRK",
+      "adres": null,
+      "kisa": "TÜ",
+      "renk": "#1565C0",
+      "ac": 9.9,
+      "dc_standart": 13.7,
+      "dc_hizli": 13.7,
+      "dc_ultra": 13.7,
+      "dc": 13.7,
+      "dcYuksek": 13.7,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Türk Şarj",
+      "ad": "Türk Şarj",
+      "adres": null,
+      "kisa": "TŞ",
+      "renk": "#37474F",
+      "ac": 9.4,
+      "dc_standart": 11.8,
+      "dc_hizli": 11.8,
+      "dc_ultra": 11.8,
+      "dc": 11.8,
+      "dcYuksek": 11.8,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Vizyoneks",
+      "ad": "Vizyoneks",
+      "adres": null,
+      "kisa": "Vİ",
+      "renk": "#1565C0",
+      "ac": 8.0,
+      "dc_standart": 12.0,
+      "dc_hizli": 12.0,
+      "dc_ultra": 12.0,
+      "dc": 12.0,
+      "dcYuksek": 12.0,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Autovolt",
+      "ad": "Autovolt",
+      "adres": null,
+      "kisa": "AU",
+      "renk": "#0B667A",
+      "ac": 9.99,
+      "dc_standart": 12.49,
+      "dc_hizli": 12.49,
+      "dc_ultra": 12.49,
+      "dc": 12.49,
+      "dcYuksek": 12.49,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Bladeco",
+      "ad": "Bladeco",
+      "adres": null,
+      "kisa": "BL",
+      "renk": "#37474F",
+      "ac": 8.98,
+      "dc_standart": 11.98,
+      "dc_hizli": 11.98,
+      "dc_ultra": 11.98,
+      "dc": 11.98,
+      "dcYuksek": 11.98,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Cavalier",
+      "ad": "Cavalier",
+      "adres": null,
+      "kisa": "CA",
+      "renk": "#00695C",
+      "ac": 13.0,
+      "dc_standart": 16.0,
+      "dc_hizli": 16.0,
+      "dc_ultra": 16.0,
+      "dc": 16.0,
+      "dcYuksek": 16.0,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Çelikler Enerji",
+      "ad": "Çelikler Enerji",
+      "adres": null,
+      "kisa": "ÇE",
+      "renk": "#2E7D32",
+      "ac": 9.99,
+      "dc_standart": 12.99,
+      "dc_hizli": 12.99,
+      "dc_ultra": 12.99,
+      "dc": 12.99,
+      "dcYuksek": 12.99,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Clixolar",
+      "ad": "Clixolar",
+      "adres": null,
+      "kisa": "CL",
+      "renk": "#6A1B9A",
+      "ac": 9.49,
+      "dc_standart": 12.99,
+      "dc_hizli": 12.99,
+      "dc_ultra": 12.99,
+      "dc": 12.99,
+      "dcYuksek": 12.99,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "CNS Solar Şarj",
+      "ad": "CNS Solar Şarj",
+      "adres": null,
+      "kisa": "CS",
+      "renk": "#283593",
+      "ac": 9.15,
+      "dc_standart": 10.0,
+      "dc_hizli": 10.0,
+      "dc_ultra": 10.0,
+      "dc": 10.0,
+      "dcYuksek": 10.0,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "B-Force",
+      "ad": "B-Force",
+      "adres": null,
+      "kisa": "BF",
+      "renk": "#0B667A",
+      "ac": 10.9,
+      "dc_standart": 13.9,
+      "dc_hizli": 13.9,
+      "dc_ultra": 13.9,
+      "dc": 13.9,
+      "dcYuksek": 13.9,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Doğuş Dijital Enerji",
+      "ad": "Doğuş Dijital Enerji",
+      "adres": null,
+      "kisa": "DD",
+      "renk": "#C62828",
+      "ac": 11.19,
+      "dc_standart": 13.99,
+      "dc_hizli": 13.99,
+      "dc_ultra": 13.99,
+      "dc": 13.99,
+      "dcYuksek": 13.99,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Tam Şarj",
+      "ad": "Tam Şarj",
+      "adres": null,
+      "kisa": "TŞ",
+      "renk": "#D84315",
+      "ac": 10.49,
+      "dc_standart": 13.99,
+      "dc_hizli": 13.99,
+      "dc_ultra": 13.99,
+      "dc": 13.99,
+      "dcYuksek": 13.99,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "ŞarjStart",
+      "ad": "ŞarjStart",
+      "adres": null,
+      "kisa": "ŞA",
+      "renk": "#0B667A",
+      "ac": 9.5,
+      "dc_standart": 12.75,
+      "dc_hizli": 12.75,
+      "dc_ultra": 12.75,
+      "dc": 12.75,
+      "dcYuksek": 12.75,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "ŞarjPlus",
+      "ad": "ŞarjPlus",
+      "adres": null,
+      "kisa": "ŞA",
+      "renk": "#1565C0",
+      "ac": 9.9,
+      "dc_standart": 12.9,
+      "dc_hizli": 12.9,
+      "dc_ultra": 12.9,
+      "dc": 12.9,
+      "dcYuksek": 12.9,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "ŞARJLAN",
+      "ad": "ŞARJLAN",
+      "adres": null,
+      "kisa": "ŞA",
+      "renk": "#0B667A",
+      "ac": 9.49,
+      "dc_standart": 13.49,
+      "dc_hizli": 13.49,
+      "dc_ultra": 13.49,
+      "dc": 13.49,
+      "dcYuksek": 13.49,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "ŞarjPark",
+      "ad": "ŞarjPark",
+      "adres": null,
+      "kisa": "ŞA",
+      "renk": "#C62828",
+      "ac": 8.45,
+      "dc_standart": 12.45,
+      "dc_hizli": 12.45,
+      "dc_ultra": 12.45,
+      "dc": 12.45,
+      "dcYuksek": 12.45,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Şarjed Park",
+      "ad": "Şarjed Park",
+      "adres": null,
+      "kisa": "ŞP",
+      "renk": "#6A1B9A",
+      "ac": 9.99,
+      "dc_standart": 12.9,
+      "dc_hizli": 12.9,
+      "dc_ultra": 12.9,
+      "dc": 12.9,
+      "dcYuksek": 12.9,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Spectrum",
+      "ad": "Spectrum",
+      "adres": null,
+      "kisa": "SP",
+      "renk": "#C62828",
+      "ac": 9.89,
+      "dc_standart": 12.96,
+      "dc_hizli": 12.96,
+      "dc_ultra": 12.96,
+      "dc": 12.96,
+      "dcYuksek": 12.96,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Solinved",
+      "ad": "Solinved",
+      "adres": null,
+      "kisa": "SO",
+      "renk": "#283593",
+      "ac": 9.99,
+      "dc_standart": 13.99,
+      "dc_hizli": 13.99,
+      "dc_ultra": 13.99,
+      "dc": 13.99,
+      "dcYuksek": 13.99,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Sepaş",
+      "ad": "Sepaş",
+      "adres": null,
+      "kisa": "SE",
+      "renk": "#37474F",
+      "ac": 9.9,
+      "dc_standart": 12.9,
+      "dc_hizli": 12.9,
+      "dc_ultra": 12.9,
+      "dc": 12.9,
+      "dcYuksek": 12.9,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Rst ChargePoint",
+      "ad": "Rst ChargePoint",
+      "adres": null,
+      "kisa": "RC",
+      "renk": "#283593",
+      "ac": 5.9,
+      "dc_standart": 13.99,
+      "dc_hizli": 13.99,
+      "dc_ultra": 13.99,
+      "dc": 13.99,
+      "dcYuksek": 13.99,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "TR Charge",
+      "ad": "TR Charge",
+      "adres": null,
+      "kisa": "TC",
+      "renk": "#2E7D32",
+      "ac": 9.9,
+      "dc_standart": 13.5,
+      "dc_hizli": 13.5,
+      "dc_ultra": 13.5,
+      "dc": 13.5,
+      "dcYuksek": 13.5,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Tripy",
+      "ad": "Tripy",
+      "adres": null,
+      "kisa": "TR",
+      "renk": "#0B667A",
+      "ac": 9.5,
+      "dc_standart": 12.99,
+      "dc_hizli": 12.99,
+      "dc_ultra": 12.99,
+      "dc": 12.99,
+      "dcYuksek": 12.99,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "CheckPoint",
+      "ad": "CheckPoint",
+      "adres": null,
+      "kisa": "CH",
+      "renk": "#2E7D32",
+      "ac": 7.89,
+      "dc_standart": 9.49,
+      "dc_hizli": 9.49,
+      "dc_ultra": 9.49,
+      "dc": 9.49,
+      "dcYuksek": 9.49,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Rönesans Charger",
+      "ad": "Rönesans Charger",
+      "adres": null,
+      "kisa": "RC",
+      "renk": "#00838F",
+      "ac": 10.99,
+      "dc_standart": 15.99,
+      "dc_hizli": 15.99,
+      "dc_ultra": 15.99,
+      "dc": 15.99,
+      "dcYuksek": 15.99,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Aktif Şarj",
+      "ad": "Aktif Şarj",
+      "adres": null,
+      "kisa": "AŞ",
+      "renk": "#D84315",
+      "ac": 9.8,
+      "dc_standart": 12.9,
+      "dc_hizli": 12.9,
+      "dc_ultra": 12.9,
+      "dc": 12.9,
+      "dcYuksek": 12.9,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "AVRUPA ŞARJ",
+      "ad": "AVRUPA ŞARJ",
+      "adres": null,
+      "kisa": "AŞ",
+      "renk": "#283593",
+      "ac": 8.99,
+      "dc_standart": 10.99,
+      "dc_hizli": 10.99,
+      "dc_ultra": 10.99,
+      "dc": 10.99,
+      "dcYuksek": 10.99,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Teknus",
+      "ad": "Teknus",
+      "adres": null,
+      "kisa": "TE",
+      "renk": "#2E7D32",
+      "ac": 9.95,
+      "dc_standart": 14.98,
+      "dc_hizli": 14.98,
+      "dc_ultra": 14.98,
+      "dc": 14.98,
+      "dcYuksek": 14.98,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "PowerPay",
+      "ad": "PowerPay",
+      "adres": null,
+      "kisa": "PO",
+      "renk": "#37474F",
+      "ac": 9.9,
+      "dc_standart": 12.9,
+      "dc_hizli": 12.9,
+      "dc_ultra": 12.9,
+      "dc": 12.9,
+      "dcYuksek": 12.9,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "cvcharging",
+      "ad": "CV Charging",
+      "adres": null,
+      "kisa": "CV",
+      "renk": "#00A651",
+      "ac": 9.99,
+      "dc_standart": 13.49,
+      "dc_hizli": 13.49,
+      "dc_ultra": 13.49,
+      "dc": 13.49,
+      "dcYuksek": 13.49,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Ecomobil",
+      "ad": "Ecomobil",
+      "adres": null,
+      "kisa": "EC",
+      "renk": "#1565C0",
+      "ac": 6.5,
+      "dc_standart": 9.0,
+      "dc_hizli": 9.0,
+      "dc_ultra": 9.0,
+      "dc": 9.0,
+      "dcYuksek": 9.0,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Qopuz Energy",
+      "ad": "Qopuz Energy",
+      "adres": null,
+      "kisa": "QE",
+      "renk": "#2E7D32",
+      "ac": 9.76,
+      "dc_standart": 11.9,
+      "dc_hizli": 11.9,
+      "dc_ultra": 11.9,
+      "dc": 11.9,
+      "dcYuksek": 11.9,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Promaster",
+      "ad": "Promaster",
+      "adres": null,
+      "kisa": "PR",
+      "renk": "#37474F",
+      "ac": 8.5,
+      "dc_standart": 11.5,
+      "dc_hizli": 11.5,
+      "dc_ultra": 11.5,
+      "dc": 11.5,
+      "dcYuksek": 11.5,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Plug&drive",
+      "ad": "Plug&drive",
+      "adres": null,
+      "kisa": "PL",
+      "renk": "#2E7D32",
+      "ac": 9.99,
+      "dc_standart": 12.99,
+      "dc_hizli": 12.99,
+      "dc_ultra": 12.99,
+      "dc": 12.99,
+      "dcYuksek": 12.99,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Best Charge",
+      "ad": "Best Charge",
+      "adres": null,
+      "kisa": "BC",
+      "renk": "#37474F",
+      "ac": 8.6,
+      "dc_standart": 13.69,
+      "dc_hizli": 13.69,
+      "dc_ultra": 13.69,
+      "dc": 13.69,
+      "dcYuksek": 13.69,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "EVC Charge",
+      "ad": "EVC Charge",
+      "adres": null,
+      "kisa": "EC",
+      "renk": "#1565C0",
+      "ac": 9.79,
+      "dc_standart": 13.79,
+      "dc_hizli": 13.79,
+      "dc_ultra": 13.79,
+      "dc": 13.79,
+      "dcYuksek": 13.79,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Odeon Şarj",
+      "ad": "Odeon Şarj",
+      "adres": null,
+      "kisa": "OŞ",
+      "renk": "#0B667A",
+      "ac": 10.89,
+      "dc_standart": 13.89,
+      "dc_hizli": 13.89,
+      "dc_ultra": 13.89,
+      "dc": 13.89,
+      "dcYuksek": 13.89,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "ERC Charge",
+      "ad": "ERC Charge",
+      "adres": null,
+      "kisa": "EC",
+      "renk": "#2E7D32",
+      "ac": 8.9,
+      "dc_standart": 10.9,
+      "dc_hizli": 10.9,
+      "dc_ultra": 10.9,
+      "dc": 10.9,
+      "dcYuksek": 10.9,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Otoşarj",
+      "ad": "Otoşarj",
+      "adres": null,
+      "kisa": "OT",
+      "renk": "#C62828",
+      "ac": 8.49,
+      "dc_standart": 12.99,
+      "dc_hizli": 12.99,
+      "dc_ultra": 12.99,
+      "dc": 12.99,
+      "dcYuksek": 12.99,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Interdata",
+      "ad": "Interdata",
+      "adres": null,
+      "kisa": "IN",
+      "renk": "#37474F",
+      "ac": 6.1,
+      "dc_standart": 7.7,
+      "dc_hizli": 7.7,
+      "dc_ultra": 7.7,
+      "dc": 7.7,
+      "dcYuksek": 7.7,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Acrobat",
+      "ad": "Acrobat",
+      "adres": null,
+      "kisa": "AC",
+      "renk": "#D84315",
+      "ac": 9.0,
+      "dc_standart": 11.0,
+      "dc_hizli": 11.0,
+      "dc_ultra": 11.0,
+      "dc": 11.0,
+      "dcYuksek": 11.0,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "EKA Enerji",
+      "ad": "EKA Enerji",
+      "adres": null,
+      "kisa": "EE",
+      "renk": "#1565C0",
+      "ac": 9.7,
+      "dc_standart": 12.8,
+      "dc_hizli": 12.8,
+      "dc_ultra": 12.8,
+      "dc": 12.8,
+      "dcYuksek": 12.8,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Minus Energy",
+      "ad": "Minus Energy",
+      "adres": null,
+      "kisa": "ME",
+      "renk": "#283593",
+      "ac": 9.2,
+      "dc_standart": 12.5,
+      "dc_hizli": 12.5,
+      "dc_ultra": 12.5,
+      "dc": 12.5,
+      "dcYuksek": 12.5,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Mithra",
+      "ad": "Mithra",
+      "adres": null,
+      "kisa": "Mİ",
+      "renk": "#00838F",
+      "ac": 10.99,
+      "dc_standart": 15.59,
+      "dc_hizli": 15.59,
+      "dc_ultra": 15.59,
+      "dc": 15.59,
+      "dcYuksek": 15.59,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    },
+    {
+      "id": "Eskişehir Endüstriyel Enerji",
+      "ad": "Eskişehir Endüstriyel Enerji",
+      "adres": null,
+      "kisa": "EE",
+      "renk": "#37474F",
+      "ac": 7.99,
+      "dc_standart": 9.59,
+      "dc_hizli": 9.59,
+      "dc_ultra": 9.59,
+      "dc": 9.59,
+      "dcYuksek": 9.59,
+      "maxKw": 180,
+      "soketler": [
+        "CCS2",
+        "Type2"
+      ],
+      "tarih": "02.12.2026"
+    }
+  ]
+}
