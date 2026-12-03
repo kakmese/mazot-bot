@@ -2,8 +2,13 @@ name: Otomatik Fiyat Güncelleme
 
 on:
   schedule:
-    # UTC saatiyle 22:00 (Türkiye saatiyle 01:00)
-    - cron: '0 22 * * *'
+    # GitHub Actions :00 tam saatlerinde yoğunluktan saatlerce gecikebildiği için
+    # ara dakikalarda günde 4 kez çalışır (Türkiye saati UTC+3):
+    # 00:17 TR, 01:23 TR, 06:19 TR (sabah yedek) ve 12:37 TR (gün içi kontrol)
+    - cron: '17 21 * * *'
+    - cron: '23 22 * * *'
+    - cron: '19 3 * * *'
+    - cron: '37 9 * * *'
   workflow_dispatch: # İstersen butona basıp elle de çalıştırabilmen için
 
 permissions:
@@ -40,9 +45,11 @@ jobs:
           git config --global user.name 'MazotBot'
           git config --global user.email 'bot@mazotapp.com'
           git add veriler.json durum.json gecmis.json
+          [ -d veriler ] && git add veriler/ || true
           if git diff --staged --quiet; then
             echo "Fiyatlarda değişiklik yok."
           else
             git commit -m "Güncel fiyatlar: $(date +'%Y-%m-%d')"
+            git pull --rebase --autostash
             git push
           fi
