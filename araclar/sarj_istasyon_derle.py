@@ -1022,12 +1022,195 @@ def derle(klasor):
     return cikti, rapor
 
 
+def soket_mask_coz(mask):
+    liste = []
+    if mask & 1:
+        liste.append('CCS2')
+    if mask & 2:
+        liste.append('Type2')
+    if mask & 4:
+        liste.append('CHAdeMO')
+    return liste
+
+
+def _tarife_sozlugu(tarife_veri):
+    sozluk = {}
+    if not isinstance(tarife_veri, dict):
+        return sozluk
+    for op in tarife_veri.get('operatorler') or []:
+        if not isinstance(op, dict):
+            continue
+        oid = op.get('id')
+        if not oid:
+            continue
+        dc = None
+        for k in ('dc_hizli', 'dc_standart', 'dc_ultra', 'dc'):
+            v = op.get(k)
+            if isinstance(v, (int, float)) and v > 0:
+                dc = round(float(v), 2)
+                break
+        ac = op.get('ac')
+        ac = round(float(ac), 2) if isinstance(ac, (int, float)) and ac > 0 else None
+        sozluk[oid] = {
+            'ad': op.get('ad') or op.get('operator') or oid,
+            'dcFiyat': dc,
+            'acFiyat': ac,
+        }
+    return sozluk
+
+
+def yeni_istasyonlari_hesapla(eski_veri, yeni_veri, onceki_yeni_veri=None, tarife_veri=None, bugun=None):
+    """Önceki ve yeni sarj_istasyonlari.json farkından gerçekten yeni açılan
+    şarj istasyonlarını (son 14 gün kayan liste) çıkarır.
+    """
+    simdi_utc = datetime.now(timezone.utc)
+    bugun_str = bugun or simdi_utc.strftime('%Y-%m-%d')
+    tarifeler = _tarife_sozlugu(tarife_veri)
+
+    mevcut_yeni = []
+    if isinstance(onceki_yeni_veri, dict) and isinstance(onceki_yeni_veri.get('istasyonlar'), list):
+        for kayit in onceki_yeni_veri['istasyonlar']:
+            if not isinstance(kayit, dict) or not kayit.get('tarih'):
+                continue
+            try:
+                t = datetime.strptime(kayit['tarih'][:10], '%Y-%m-%d').replace(tzinfo=timezone.utc)
+                if (simdi_utc - t).days <= 14:
+                    mevcut_yeni.append(kayit)
+            except Exception:
+                continue
+
+    bugun_bulunan = []
+    eski_satirlar = eski_veri.get('i') if isinstance(eski_veri, dict) else None
+    yeni_satirlar = yeni_veri.get('i') if isinstance(yeni_veri, dict) else None
+
+    if (
+        isinstance(eski_satirlar, list)
+        and isinstance(yeni_satirlar, list)
+        and len(eski_satirlar) >= 5000
+        and len(yeni_satirlar) >= int(len(eski_satirlar) * 0.85)
+    ):
+        eski_op = eski_veri.get('o') or []
+        yeni_op = yeni_veri.get('o') or []
+        yeni_il = yeni_veri.get('il') or []
+        yeni_ilce = yeni_veri.get('ilce') or []
+
+        hucre = 0.0025  # ~275 m
+        eski_izgara = defaultdict(list)
+        for s in eski_satirlar:
+            lat, lon = s[0], s[1]
+            op = eski_op[s[2]] if s[2] >= 0 and s[2] < len(eski_op) else None
+            eski_izgara[(int(lat / hucre), int(lon / hucre))].append((lat, lon, op))
+
+        for s in yeni_satirlar:
+            lat, lon, oi, ili, ilcei, ad, ac_sayi, dc_sayi, kw, mask = s
+            op = yeni_op[oi] if oi >= 0 and oi < len(yeni_op) else None
+            il = yeni_il[ili] if ili >= 0 and ili < len(yeni_il) else None
+            ilce = yeni_ilce[ilcei] if ilcei >= 0 and ilcei < len(yeni_ilce) else None
+            if not il or (not op and not ad):
+                continue
+
+            gx, gy = int(lat / hucre), int(lon / hucre)
+            var_mi = False
+            for dx in (-1, 0, 1):
+                if var_mi:
+                    break
+                for dy in (-1, 0, 1):
+                    for elat, elon, eop in eski_izgara.get((gx + dx, gy + dy), ()):
+                        d = mesafe_m(lat, lon, elat, elon)
+                        if d < 120 or (op and eop == op and d < 220):
+                            var_mi = True
+                            break
+                    if var_mi:
+                        break
+            if var_mi:
+                continue
+
+            t_bilgi = tarifeler.get(op) or {}
+            op_ad = t_bilgi.get('ad') or (op.upper() if op and len(op) <= 4 else (op.title() if op else 'Şarj İstasyonu'))
+            ist_id = f"{op or 'sarj'}_{int(round(lat * 10000))}_{int(round(lon * 10000))}"
+            bugun_bulunan.append({
+                'id': ist_id,
+                'tarih': bugun_str,
+                'lat': round(float(lat), 5),
+                'lon': round(float(lon), 5),
+                'operatorId': op,
+                'operatorAd': op_ad,
+                'sehir': il,
+                'ilce': ilce,
+                'ad': ad or '',
+                'acSayi': int(ac_sayi or 0),
+                'dcSayi': int(dc_sayi or 0),
+                'maxKw': int(kw or 0),
+                'soketler': soket_mask_coz(int(mask or 3)),
+                'dcFiyat': t_bilgi.get('dcFiyat'),
+                'acFiyat': t_bilgi.get('acFiyat'),
+            })
+
+        # Toplu kaynak kesintisi/yeniden aktarım sıçramasını bildirim yağmuruna çevirme
+        if len(bugun_bulunan) > 250:
+            print(f'UYARI: Tek seferde {len(bugun_bulunan)} yeni istasyon farkı (olası kaynak yenilenmesi); bildirim listesi atlandı.')
+            bugun_bulunan = []
+
+    # Birleştir + 150 m içi kopyaları ele + en yeniden eskiye sırala
+    birlesik = []
+    gorulen_id = set()
+    for kayit in bugun_bulunan + mevcut_yeni:
+        kid = kayit.get('id')
+        if not kid or kid in gorulen_id:
+            continue
+        # Mevcut kaydın fiyatını da en güncel tarifeyle tazele
+        t_bilgi = tarifeler.get(kayit.get('operatorId'))
+        if t_bilgi:
+            kayit = {
+                **kayit,
+                'operatorAd': t_bilgi.get('ad') or kayit.get('operatorAd'),
+                'dcFiyat': t_bilgi.get('dcFiyat') if t_bilgi.get('dcFiyat') is not None else kayit.get('dcFiyat'),
+                'acFiyat': t_bilgi.get('acFiyat') if t_bilgi.get('acFiyat') is not None else kayit.get('acFiyat'),
+            }
+        yakin_var = any(
+            mesafe_m(kayit['lat'], kayit['lon'], x['lat'], x['lon']) < 150
+            and kayit.get('operatorId') == x.get('operatorId')
+            for x in birlesik
+        )
+        if yakin_var:
+            continue
+        gorulen_id.add(kid)
+        birlesik.append(kayit)
+
+    birlesik.sort(key=lambda x: (x.get('tarih') or '', x.get('maxKw') or 0), reverse=True)
+    return {
+        'v': 1,
+        'guncelleme': simdi_utc.strftime('%Y-%m-%dT%H:%M:%SZ'),
+        'bugunYeniSayi': len(bugun_bulunan),
+        'istasyonlar': birlesik[:200],
+    }
+
+
+def _json_oku(yol):
+    try:
+        with open(yol, 'r', encoding='utf-8') as f:
+            return json.load(f)
+    except Exception:
+        return None
+
+
 def atomik_yaz(yol, veri):
     os.makedirs(os.path.dirname(os.path.abspath(yol)), exist_ok=True)
     gecici = f'{yol}.tmp'
     with open(gecici, 'w', encoding='utf-8') as f:
         json.dump(veri, f, ensure_ascii=False, separators=(',', ':'))
     os.replace(gecici, yol)
+
+
+def _arg_listesi(args, bayrak):
+    if bayrak not in args:
+        return []
+    idx = args.index(bayrak) + 1
+    out = []
+    while idx < len(args) and not args[idx].startswith('--'):
+        out.append(args[idx])
+        idx += 1
+    return out
 
 
 def main():
@@ -1037,10 +1220,24 @@ def main():
         sys.exit(2)
     klasor = args[0]
     os.makedirs(klasor, exist_ok=True)
-    ciktilar = [os.path.join(KOK, 'src', 'data', 'sarjIstasyonlari.json')]
-    if '--cikti' in args:
-        idx = args.index('--cikti')
-        ciktilar = [a for a in args[idx + 1:] if not a.startswith('--')]
+    ciktilar = _arg_listesi(args, '--cikti') or [os.path.join(KOK, 'src', 'data', 'sarjIstasyonlari.json')]
+    yeni_ciktilar = _arg_listesi(args, '--yeni')
+    tarife_arg = _arg_listesi(args, '--tarife')
+    tarife_yolu = tarife_arg[0] if tarife_arg else os.path.join(KOK, 'sarj-fiyatlar.json')
+
+    # Yazmadan önce mevcut dosyaları oku (yeni açılan istasyon farkı için)
+    eski_veri = None
+    for yol in ciktilar:
+        eski_veri = _json_oku(yol)
+        if eski_veri:
+            break
+    onceki_yeni_veri = None
+    for yol in yeni_ciktilar:
+        onceki_yeni_veri = _json_oku(yol)
+        if onceki_yeni_veri:
+            break
+    tarife_veri = _json_oku(tarife_yolu) or _json_oku(os.path.join(KOK, 'src', 'data', 'sarjTarifeleri.json'))
+
     if '--indir' in args:
         sinir_indir(os.path.join(klasor, 'ilce_sinir.geojson'))
         zes_indir(os.path.join(klasor, 'zes.json'))
@@ -1064,6 +1261,15 @@ def main():
     for yol in ciktilar:
         atomik_yaz(yol, cikti)
         print(f'Yazıldı: {yol} ({os.path.getsize(yol):,} B)')
+
+    if yeni_ciktilar:
+        yeni_cikti = yeni_istasyonlari_hesapla(eski_veri, cikti, onceki_yeni_veri, tarife_veri)
+        rapor['bugun_yeni_istasyon'] = yeni_cikti['bugunYeniSayi']
+        rapor['son_14_gun_yeni'] = len(yeni_cikti['istasyonlar'])
+        for yol in yeni_ciktilar:
+            atomik_yaz(yol, yeni_cikti)
+            print(f'Yazıldı: {yol} ({os.path.getsize(yol):,} B · {yeni_cikti["bugunYeniSayi"]} yeni)')
+
     print(json.dumps(rapor, ensure_ascii=False, indent=2))
 
 
