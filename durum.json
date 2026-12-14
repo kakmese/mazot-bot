@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-14T09:38:19Z",
+ "guncelleme": "2026-12-14T10:07:23Z",
  "veri_tarihi": "14.12.2026",
  "il": 82,
  "ilce": 973,
@@ -14,12 +14,12 @@
    "degisim": 0.06
   },
   "euro": {
-   "deger": 55.1845,
-   "degisim": -0.13
+   "deger": 55.1905,
+   "degisim": -0.12
   },
   "brent": {
-   "deger": 85.45,
-   "degisim": 0.8
+   "deger": 85.95,
+   "degisim": 1.39
   }
  }
 }
