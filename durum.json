@@ -1,25 +1,25 @@
 {
- "guncelleme": "2026-12-23T16:55:47Z",
- "veri_tarihi": "23.12.2026",
+ "guncelleme": "2026-12-24T01:36:03Z",
+ "veri_tarihi": "24.12.2026",
  "il": 82,
  "ilce": 973,
- "kayit": 26521,
+ "kayit": 25568,
  "bos_ilce": 0,
  "indirilemeyen": 0,
  "atilan_eski_fiyat": 131,
  "silinen_aykiri_fiyat": 870,
  "piyasa": {
   "dolar": {
-   "deger": 51.4887,
-   "degisim": 0.05
+   "deger": 51.6323,
+   "degisim": 0.29
   },
   "euro": {
-   "deger": 55.1023,
-   "degisim": -0.04
+   "deger": 55.1544,
+   "degisim": 0.06
   },
   "brent": {
-   "deger": 88.6,
-   "degisim": -3.0
+   "deger": 88.4,
+   "degisim": 0.12
   }
  }
 }
