@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-24T10:45:40Z",
+ "guncelleme": "2026-12-24T16:52:22Z",
  "veri_tarihi": "24.12.2026",
  "il": 82,
  "ilce": 973,
@@ -10,16 +10,16 @@
  "silinen_aykiri_fiyat": 870,
  "piyasa": {
   "dolar": {
-   "deger": 51.6277,
+   "deger": 51.6257,
    "degisim": 0.28
   },
   "euro": {
-   "deger": 55.2193,
-   "degisim": 0.17
+   "deger": 55.3118,
+   "degisim": 0.34
   },
   "brent": {
-   "deger": 88.36,
-   "degisim": -0.1
+   "deger": 87.99,
+   "degisim": -0.52
   }
  }
 }
