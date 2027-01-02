@@ -1,6 +1,6 @@
 {
- "guncelleme": "2027-01-01T17:45:14Z",
- "veri_tarihi": "01.01.2027",
+ "guncelleme": "2027-01-02T02:04:53Z",
+ "veri_tarihi": "02.01.2027",
  "il": 82,
  "ilce": 973,
  "kayit": 25566,
@@ -10,7 +10,7 @@
  "silinen_aykiri_fiyat": 868,
  "piyasa": {
   "dolar": {
-   "deger": 51.8373,
+   "deger": 51.8372,
    "degisim": 0.02
   },
   "euro": {
